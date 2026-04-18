@@ -1,0 +1,107 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: "MyGeorgian";
+  src: url("../font/GoogleSans_17pt-Medium.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+body {
+  background-color: #d9e9f5;
+  font-family: "MyGeorgian" !important;
+  color: #05111f;
+}
+body header {
+  animation: animation;
+  animation-timeline: view();
+  position: fixed;
+  width: 100%;
+  background-color: #d9e9f5;
+  z-index: 999;
+  margin-top: 0px;
+}
+body header h1 {
+  font-family: "MyGeorgian";
+}
+body header h1 a {
+  text-decoration: none;
+  font-family: "MyGeorgian";
+  color: #05111f;
+}
+body header h1:hover {
+  text-decoration: underline;
+}
+body header nav ul {
+  display: flex;
+  list-style: none;
+  gap: 15px;
+  padding: 20px 0px;
+}
+body header nav ul li a {
+  color: #05111f;
+  text-decoration: none;
+}
+body header nav ul li:hover {
+  text-decoration: underline;
+}
+body main {
+  animation: animation-b 2s;
+}
+body main section {
+  width: 100%;
+  text-align: center;
+  background-color: #05111f;
+  color: #d9e9f5;
+  padding-bottom: 50px;
+}
+body main section video {
+  width: 100%;
+  height: 600px;
+  object-fit: cover;
+}
+body main section .s-b-a {
+  padding-top: 10px;
+  animation: animation;
+  animation-timeline: view();
+}
+body main section .s-b-a h2 {
+  margin-top: 50px;
+  font-size: 50px;
+  margin-bottom: 40px;
+}
+body main section .s-b-a p {
+  font-size: x-large;
+}
+body footer {
+  display: flex;
+  justify-content: space-between;
+  font-size: x-large;
+  background-color: #d9e9f5;
+}
+body footer .f-a {
+  margin-top: 100px;
+  margin-left: 50px;
+}
+body footer p {
+  margin-top: 10px;
+}
+body footer iframe {
+  width: 300px;
+  height: 300px;
+  margin-right: 50px;
+}
+
+@keyframes animation-b {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/*# sourceMappingURL=d.css.map */

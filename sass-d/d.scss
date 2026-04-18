@@ -1,0 +1,122 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+$txt-color: #05111f;
+$bg: #d9e9f5;
+@font-face {
+  font-family: "MyGeorgian";
+  src: url("../font/GoogleSans_17pt-Medium.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  background-color: $bg;
+  font-family: "MyGeorgian" !important;
+  color: $txt-color;
+  header {
+    animation: animation;
+    animation-timeline: view();
+    // display: flex;
+    // justify-content: space-between;
+    // align-items: center;
+    // padding: 20px 15px;
+    position: fixed;
+    width: 100%;
+    background-color: $bg;
+    z-index: 999;
+    margin-top: 0px;
+
+    h1 {
+      font-family: "MyGeorgian";
+      a {
+        text-decoration: none;
+        font-family: "MyGeorgian";
+        color: $txt-color;
+      }
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+    nav {
+      ul {
+        display: flex;
+        list-style: none;
+        gap: 15px;
+        padding: 20px 0px;
+
+        li {
+          a {
+            color: $txt-color;
+            text-decoration: none;
+          }
+          &:hover {
+            text-decoration: underline;
+          }
+        }
+      }
+    }
+  }
+
+  main {
+    animation: animation-b 2s;
+    section {
+        width: 100%;
+      text-align: center;
+      background-color: $txt-color;
+      color: $bg;
+      padding-bottom: 50px;
+      video {
+        width: 100%;
+        height: 600px;
+        object-fit: cover;
+      }
+      .s-b-a {
+        padding-top: 10px;
+        animation: animation;
+        animation-timeline: view();
+
+        h2 {
+          margin-top: 50px;
+          font-size: 50px;
+          margin-bottom: 40px;
+        }
+        p {
+          font-size: x-large;
+        }
+      }
+    }
+  }
+
+  footer {
+    display: flex;
+    justify-content: space-between;
+    font-size: x-large;
+    background-color: $bg;
+    // margin-top: 50px;
+    .f-a {
+      margin-top: 100px;
+      margin-left: 50px;
+    }
+    p {
+      margin-top: 10px;
+    }
+    iframe {
+      width: 300px;
+      height: 300px;
+      margin-right: 50px;
+    }
+  }
+}
+
+@keyframes animation-b  {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

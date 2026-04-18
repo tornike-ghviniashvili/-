@@ -1,0 +1,155 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+@font-face {
+  font-family: "MyGeorgian";
+  src: url("../font/GoogleSans_17pt-Medium.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+main {
+  background-color: #05111f;
+  // display: flex;
+  color: #d9e9f5;
+  font-family: "MyGeorgian" !important;
+  .n {
+    h1 {
+      margin-left: 42%;
+      color: #05111f;
+    }
+    padding-top: 100px;
+    width: 100%;
+  }
+  .d {
+    margin-top: 100px;
+    margin-left: 190px;
+
+    img {
+      width: 200px;
+      height: 200px;
+      // margin-right: 40px;
+
+      scale: 0.7;
+      transition: 1s;
+      transform: rotate(45deg);
+    }
+    img:hover {
+      transform: rotate(0deg);
+      scale: 1;
+      z-index: 10;
+    }
+    .a {
+      z-index: 2;
+      // position: absolute;
+    }
+    .b {
+      // position: absolute;
+      margin-left: -100px;
+      margin-top: -75px;
+      // z-index: 1;
+      overflow: hidden;
+      // top: 100px;
+    }
+  }
+  .l{
+    display: none;
+    img{
+      margin-top: 10px;
+    }
+  }
+}
+footer {
+  margin-top: -20px !important;
+}
+
+@keyframes animation {
+  from {
+    transform: translateY(50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0px);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 767px) {
+  header {
+    margin-top: 0;
+  }
+  main {
+    // margin: 0px !important;
+    padding: 0px !important;
+    .n{
+      h1{
+              margin-left: 37%;
+      }
+    }
+    .d{
+      display: none;
+    }
+    .l{
+      display: block !important;
+      img{width: 100% !important;}
+      
+    }
+  }
+
+  footer {
+    display: block !important;
+    text-align: center !important;
+    gap: 20px !important;
+
+    iframe {
+      width: 100% !important;
+      height: 250px !important;
+      margin: 0 !important;
+    }
+
+    .f-a {
+      margin: 20px 0 !important;
+    }
+  }
+}
+
+@media (min-width: 767px) and (max-width: 1023px) {
+  header {
+    margin-top: 0;
+  }
+  main {
+    // margin: 0px !important;
+    padding: 0px !important;
+    .n{
+      h1{
+              margin-left: 37%;
+      }
+    }
+    .d{
+      display: none;
+    }
+    .l{
+      display: block !important;
+      img{width: 100% !important;}
+      
+    }
+  }
+
+  footer {
+    display: block !important;
+    text-align: center !important;
+    gap: 20px !important;
+
+    iframe {
+      width: 100% !important;
+      height: 250px !important;
+      margin: 0 !important;
+    }
+
+    .f-a {
+      margin: 20px 0 !important;
+    }
+  }
+}

@@ -1,0 +1,596 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+$txt-color: #05111f;
+$bg: #d9e9f5;
+@font-face {
+  font-family: "MyGeorgian";
+  src: url("../font/GoogleSans_17pt-Medium.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  background-color: $bg;
+  font-family: "MyGeorgian";
+  color: $txt-color;
+  header {
+    animation: animation;
+    animation-timeline: view();
+    // display: flex;
+    // justify-content: space-between;
+    // align-items: center;
+    // padding: 20px 15px;
+    position: fixed;
+    width: 100%;
+    background-color: $bg;
+    z-index: 999;
+    margin-top: -50px;
+
+    h1 {
+      font-family: "MyGeorgian";
+      a {
+        text-decoration: none;
+        font-family: "MyGeorgian";
+        color: $txt-color;
+      }
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+    nav {
+      ul {
+        display: flex;
+        list-style: none;
+        gap: 15px;
+        padding: 20px 0px;
+
+        li {
+          a {
+            color: $txt-color;
+            text-decoration: none;
+          }
+          &:hover {
+            text-decoration: underline;
+          }
+        }
+      }
+    }
+  }
+  main {
+    position: relative;
+    margin-top: 50px;
+    background-color: $bg;
+    .s-a {
+      display: flex;
+      animation: animation 2s;
+      overflow: hidden;
+      div {
+        width: 50%;
+        text-align: center;
+        margin-left: px;
+        padding: 0px 30px;
+        margin-top: 50px;
+
+        h2 {
+          margin-bottom: 80px;
+          margin-top: 50px;
+          font-size: 50px;
+        }
+        p {
+          font-size: x-large;
+        }
+
+        button {
+          margin-top: 50px;
+          width: 300px;
+          height: 50px;
+          background-color: $txt-color;
+          border-radius: 20px;
+          border: none;
+          transition: 1.5s;
+
+          &:hover {
+            background-color: $bg;
+            transform: scale(1.1);
+            border: 1px solid $txt-color;
+            border-radius: 20px;
+          }
+
+          a {
+            font-size: 20px;
+            color: $bg;
+            text-decoration: none;
+            transition: 1s;
+          }
+          a:hover {
+            text-decoration: underline;
+            text-decoration-color: $txt-color;
+            color: $txt-color;
+          }
+        }
+      }
+      div {
+        width: 50%;
+        overflow: hidden;
+        img {
+        }
+      }
+    }
+    .s-b {
+      width: 100%;
+      text-align: center;
+      background-color: $txt-color;
+      color: $bg;
+      .s-b-a {
+        padding-top: 10px;
+        animation: animation;
+        animation-timeline: view();
+
+        h2 {
+          margin-top: 50px;
+          font-size: 50px;
+          margin-bottom: 40px;
+        }
+        p {
+          font-size: x-large;
+        }
+
+        button {
+          margin-top: 50px;
+          width: 300px;
+          height: 50px;
+          background-color: $txt-color;
+          border-radius: 20px;
+          border: 1px solid $bg;
+          transition: 1.5s;
+
+          &:hover {
+            background-color: $bg;
+            transform: scale(1.1);
+            border: 1px solid $txt-color;
+            border-radius: 20px;
+          }
+
+          a {
+            font-size: 20px;
+            color: $bg;
+            text-decoration: none;
+            transition: 1s;
+          }
+          a:hover {
+            text-decoration: underline;
+            text-decoration-color: $txt-color;
+            color: $txt-color;
+          }
+        }
+
+        
+      }
+      .s-b-b {
+        display: flex;
+        margin-top: 50px;
+
+        img {
+          width: 50%;
+          object-fit: cover;
+        }
+        img {
+          width: 50%;
+          object-fit: cover;
+        }
+      }
+    }
+    .s-c {
+      display: flex;
+      background-color: $txt-color;
+      width: 100%;
+      animation: animation;
+      animation-timeline: view();
+
+      .s-c-a {
+        // height: 100%;
+        width: 50%;
+        background-color: $bg;
+        margin-top: 50px;
+
+        .s-c-a-a {
+          position: sticky;
+          padding-top: 100px;
+          top: 0;
+
+          h2 {
+            font-size: 34px;
+            margin-bottom: 50px;
+            margin-left: 50px;
+            font-weight: bolder;
+          }
+          p {
+            font-size: x-large;
+            text-align: center;
+          }
+        }
+      }
+      .s-c-b {
+        width: 50%;
+        border: $txt-color;
+        margin-top: 50px;
+        div {
+          padding: 20px;
+          text-align: center;
+          width: 350px;
+          height: 350px;
+          border: 1px solid black;
+          margin-top: 20px;
+          margin-bottom: 20px;
+          margin-left: 200px;
+          background-color: $bg;
+          h3 {
+            text-align: left;
+            margin-top: 40px;
+            margin-bottom: 40px;
+            font-size: x-large;
+          }
+          p {
+            line-gap-override: 4px;
+          }
+        }
+      }
+    }
+    .s-d {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      grid-template-rows: repeat(4, minmax(40px, auto));
+      animation: animation;
+      animation-timeline: view();
+
+      img {
+        width: 100%;
+      }
+
+      .s-d-a {
+        display: flex;
+        align-items: center;
+        h2 {
+          font-size: 60px;
+          margin-left: 40px;
+        }
+      }
+      .s-d-b {
+      }
+      .s-d-c {
+      }
+      .s-d-d {
+        text-align: center;
+        margin: auto;
+        font-size: x-large;
+        p {
+          margin-bottom: 20px;
+        }
+      }
+      .s-d-e {
+        text-align: center;
+        margin: auto;
+        font-size: x-large;
+        p {
+          margin-bottom: 20px;
+        }
+      }
+      .s-d-f {
+      }
+      .s-d-g {
+      }
+      .s-d-h {
+        text-align: center;
+        margin: auto;
+        font-size: x-large;
+        p {
+          margin-bottom: 20px;
+        }
+      }
+    }
+    .s-e {
+      background-color: $txt-color;
+      display: flex;
+      animation: animation;
+      // animation-timeline: view();
+      img {
+        margin: 50px;
+        // width: 45%;
+      }
+      #a {
+        width: 50%;
+        color: $bg;
+        margin-top: 50px;
+      }
+      label {
+      }
+      &::after {
+        content: "*";
+        color: red;
+      }
+      input {
+        width: 100%;
+        background-color: $txt-color;
+        border: none;
+        border-bottom: 1px solid white;
+        color: white;
+      }
+      &:focus{
+        border: none;
+      }
+      div {
+        width: 90%;
+        color: $bg;
+        margin-top: 50px;
+      }
+      button {
+        margin: 50px 0px 50px 5px;
+        padding: 10px 15px;
+        color: $txt-color;
+        background-color: $bg;
+        border: none;
+        border-radius: 5px;
+        transition: 1s;
+      }
+
+      button:hover {
+        transform: scale(1.2);
+        text-decoration: underline;
+      }
+    }
+  }
+  footer {
+    display: flex;
+    justify-content: space-between;
+    font-size: x-large;
+    background-color: $bg;
+    margin-top: 0px;
+    .f-a {
+      margin-top: 100px;
+      margin-left: 50px;
+    }
+    p {
+      margin-top: 10px;
+    }
+    iframe {
+      width: 300px;
+      height: 300px;
+      margin-right: 50px;
+    }
+  }
+}
+
+@keyframes animation {
+  from {
+    transform: translateY(50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0px);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 767px) {
+  header {
+    margin-top: 0;
+  }
+
+  main {
+    margin-top: 70px;
+
+    overflow-x: hidden;
+
+    .s-a {
+      flex-direction: column;
+      width: 100%;
+
+      div {
+        width: 100% !important;
+        margin-top: 20px;
+        padding: 0px;
+        overflow-x: hidden;
+
+        h2 {
+          font-size: 32px;
+          margin-bottom: 20px;
+        }
+
+        p {
+          font-size: 18px;
+        }
+
+        button {
+          width: 100%;
+        }
+      }
+
+      img {
+        width: 100% !important;
+      }
+    }
+
+    .s-b-b {
+      flex-direction: column;
+
+      img {
+        width: 100% !important;
+      }
+    }
+
+    .s-c {
+      flex-direction: column;
+
+      .s-c-a,
+      .s-c-b {
+        width: 100% !important;
+      }
+
+      .s-c-b div {
+        margin-left: auto !important;
+        margin-right: auto !important;
+        width: 90% !important;
+      }
+    }
+
+    .s-d {
+      display: block !important;
+
+      .s-d-a h2 {
+        font-size: 36px !important;
+        margin: 20px !important;
+      }
+
+      .s-d-d,
+      .s-d-e,
+      .s-d-h {
+        font-size: 18px !important;
+        padding: 20px !important;
+      }
+    }
+
+    .s-e {
+      display: block !important;
+
+      img {
+        width: 100% !important;
+        margin: 0 !important;
+      }
+
+      #a {
+        width: 100% !important;
+        padding: 20px !important;
+      }
+    }
+  }
+  footer {
+    display: block !important;
+    text-align: center !important;
+    gap: 20px !important;
+
+    iframe {
+      width: 100% !important;
+      height: 250px !important;
+      margin: 0 !important;
+    }
+
+    .f-a {
+      margin: 20px 0 !important;
+    }
+  }
+}
+
+@media (min-width: 767px) and (max-width: 1023px) {
+  header {
+    margin-top: 0;
+  }
+
+  main {
+    margin-top: 70px;
+
+    overflow-x: hidden;
+
+    .s-a {
+      flex-direction: column;
+      width: 100%;
+
+      div {
+        width: 100% !important;
+        margin-top: 20px;
+        padding: 0px;
+        overflow-x: hidden;
+
+        h2 {
+          font-size: 32px;
+          margin-bottom: 20px;
+        }
+
+        p {
+          font-size: 18px;
+        }
+
+        button {
+          width: 100%;
+        }
+      }
+
+      img {
+        width: 100% !important;
+      }
+    }
+
+    .s-b-b {
+      flex-direction: column;
+
+      img {
+        width: 100% !important;
+      }
+    }
+
+    .s-c {
+      flex-direction: column;
+
+      .s-c-a,
+      .s-c-b {
+        width: 100% !important;
+      }
+
+      .s-c-b div {
+        margin-left: auto !important;
+        margin-right: auto !important;
+        width: 90% !important;
+      }
+    }
+
+    .s-d {
+      display: block !important;
+
+      .s-d-a h2 {
+        font-size: 36px !important;
+        margin: 20px !important;
+      }
+
+      .s-d-d,
+      .s-d-e,
+      .s-d-h {
+        font-size: 18px !important;
+        padding: 20px !important;
+      }
+    }
+
+    .s-e {
+      display: block !important;
+      margin-bottom: 4 0px !important;
+
+      img {
+        width: 100% !important;
+        margin: 0 !important;
+      }
+
+      #a {
+        width: 100% !important;
+        padding: 20px !important;
+      }
+    }
+  }
+  footer {
+    display: block !important;
+    text-align: center !important;
+    gap: 20px !important;
+    margin-top: -20px !important;
+
+    iframe {
+      width: 100% !important;
+      height: 250px !important;
+      margin: 0 !important;
+    }
+
+    .f-a {
+      margin: 20px 0 !important;
+    }
+  }
+}
